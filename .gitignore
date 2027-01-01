@@ -1,0 +1,7 @@
+# 主机端构建产物
+sim/out/
+
+# 编辑器 / 系统
+.vscode/
+.DS_Store
+Thumbs.db
